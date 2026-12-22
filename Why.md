@@ -34,8 +34,4 @@
 
 ---
 
-[见字如面 · 读她的信](https://xiangsxuan2.github.io/Find-My-Brother-In-Law/)
-
-读到有共鸣的地方，可以点那句话，写下你想说的。来信由我代收，私下转交给姐姐。她会自己决定是否回信。
-
-请把想说的话和联系方式留在信里，别发在公开的 Issue 或 PR 里。
+[读她的信](./README.md)　 · 　[给她写信](https://xiangsxuan2.github.io/Find-My-Brother-In-Law/)
